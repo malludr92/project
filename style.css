@@ -1,0 +1,126 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+    background: #111111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+.navbar {
+    background: #7de1ff;
+    color: rgb(12, 12, 12);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 15px;
+}
+.navlogo {
+    display: flex;
+    align-items: center;
+    padding-right: 700px;
+}
+.navlogo img {
+    margin-right: 10px;
+}
+.navlogo h1 {
+    font-size: 28px;
+}
+.links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.hero img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.about {
+    background: white;
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.about p:first-child {
+    font-size: 30px;
+    color: #0056b3;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.about p:last-child {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer .loyout {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+footer p {
+    line-height: 1.8;
+}
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .navlogo {
+        margin-bottom: 10px;
+    }
+
+    .links {
+        display: flex;
+        padding: -15px;
+        align-items: center;
+    }
+
+    .links a {
+        margin: 8px 0;
+        padding: 15px;
+        
+    }
+
+    .hero img {
+        height: 250px;
+        width: 100%;
+    }
+
+    .about {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .about p:first-child {
+        font-size: 24px;
+    }
+
+    .about p:last-child {
+        font-size: 16px;
+    }
